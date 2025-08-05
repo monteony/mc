@@ -1,0 +1,110 @@
+#  A DeluxeMenus advanced configuration guide
+#=========================================================
+menu_title: '&8MENU (1/4)'
+open_command:
+  - menu
+open_commands:
+  - '[sound] BLOCK_BEACON_ACTIVATE'
+size: 45
+# as always, only cool people can open this menu :)
+items:
+  'rank':
+    material: paper
+    slot: 19
+    display_name: '&bRank store'
+    lore:
+      - ''
+      - '&7Nhận các quyền lợi &6XỊN'
+      - '&7bằng cách mua RANK. Nhấn'
+      - '&7tại đây để mở Menu Rank.'
+      - ''
+      - '&eQuyền lợi:'
+      - '&7• &3Knight&8: ...'
+      - '&7• &5Lord&8: ...'
+      - '&7• &eKing - &dQueen&8: ...'
+    left_click_commands:
+      - '[openguimenu] rankup'
+  'shop':
+    material: emerald
+    slot: 21
+    display_name: '&bShop'
+    lore:
+      - '&8You are missing the &bdeluxemenus.shopexample'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+  'skin':
+    material: DIAMOND_AXE
+    hide_enchantments: true
+    hide_attributes: true
+    hide_tooltip: true
+    slot: 23
+    display_name: '&bSkin shop'
+    lore:
+      - ''
+      - '&7Nơi bạn thỏa thích mua skin,'
+      - '&7Từ độ hiếm &bRare &7đến độ hiếm'
+      - '&cMythical.'
+      - ''
+      - '&eKhuyến mãi:'
+      - '&7Mua ngay lúc server Open để'
+      - '&7nhận được khuyến mãi sớm nhất.'
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+  'combo':
+    material: heart_of_the_sea
+    slot: 25
+    display_name: '&bCombo pack'
+    lore:
+      - ''
+      - '&7Sở hữu ngay &6Combo &7cực lời'
+      - '&7nhiều ưu đãi tại máy chủ'
+      - '&7của chúng tôi.'
+      - ''
+      - '&eƯu đãi:'
+      - '&7Nhấn vào để xem thêm.'      
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+  'next':
+    material: hdb-7826
+    slot: 40
+    display_name: '&f&lNEXT PAGE &a(1/4)'
+    lore:
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+      - '[openguimenu] menu2'
+  'filler_item':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36
+      - 44
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+    display_name: ' '

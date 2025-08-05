@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Temper
+  Description:
+  - Inflicts %amount%% more damage for each %radius%❤ missing.
+  Weight: 1
+  MaxLevel: 5
+  MinCost:
+    Base: 1
+    Per_Level: 11
+  MaxCost:
+    Base: 7
+    Per_Level: 11
+  AnvilCost: 3
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - TAIGA_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

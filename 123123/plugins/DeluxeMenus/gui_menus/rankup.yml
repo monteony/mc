@@ -1,0 +1,145 @@
+#  A DeluxeMenus advanced configuration guide
+#=========================================================
+menu_title: '&8Rank store'
+open_command:
+  - 'rank'
+open_commands:
+size: 45
+# as always, only cool people can open this menu :)
+items:
+  'Knight':
+    material: hdb-1511
+    slot: 20
+    display_name: '&aRank Knight'
+    lore:
+      - '&fPrefix: &8[&3Knight&8]'
+      - '&8You are missing the &bdeluxemenus.shopexample'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+    - '[console] lp user %player_name% group set knight'
+    - '[console] p take %player_name% 20'
+    - '[message] &aMua thành công'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        point:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '20'
+          deny_commands:
+          - '[message] &fBạn không đủ &epoint'
+  'Lord':
+    material: hdb-22481
+    slot: 22
+    display_name: '&aRank Lord'
+    lore:
+      - '&fPrefix: &8[&5Lord&8]'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+    - '[console] lp user %player_name% group set lord'
+    - '[console] p take %player_name% 10'
+    - '[message] &aMua thành công'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        Permission:
+          type: has permission
+          permission: 'rank.knight'
+          deny_commands:
+          - '[message] &cKhông thể mua, bạn cần sở hữu rank &3Knight &ctrước.'
+        point:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '10'
+          deny_commands:
+          - '[message] &fBạn không đủ &epoint&f.'
+  'King':
+    material: hdb-64740
+    slot: 15
+    display_name: '&aRank King'
+    lore:
+      - '&fPrefix: &8[&eKing&8]'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+    - '[console] lp user %player_name% group set king'
+    - '[console] p take %player_name% 10'
+    - '[message] &aMua thành công'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        Permission:
+          type: has permission
+          permission: 'rank.lord'
+          deny_commands:
+          - '[message] &cKhông thể mua, bạn cần sở hữu rank &5Lord &ctrước.'
+        point:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '10'
+          deny_commands:
+          - '[message] &fBạn không đủ &epoint&f.'
+  'Queen':
+    material: hdb-93516
+    slot: 33
+    display_name: '&aRank Queen'
+    lore:
+      - '&fPrefix: &8[&dQueen&8]'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+    - '[console] lp user %player_name% group set queen'
+    - '[console] p take %player_name% 10'
+    - '[message] &aMua thành công'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        Permission:
+          type: has permission
+          permission: 'rank.lord'
+          deny_commands:
+          - '[message] &cKhông thể mua, bạn cần sở hữu rank &5Lord &ctrước.'
+        point:
+          type: '>='
+          input: '%playerpoints_points%'
+          output: '10'
+          deny_commands:
+          - '[message] &fBạn không đủ &epoint&f.'
+  'back':
+    material: hdb-7827
+    slot: 40
+    display_name: '&f&lBACK TO MAIN MENU'
+    lore:
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[openguimenu] menu'
+  'filler_item':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36
+      - 44
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+    display_name: ' '

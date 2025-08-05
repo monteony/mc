@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Wither
+  Description:
+  - '%enchantment_trigger_chance%% chance to apply %enchantment_potion_type% %enchantment_potion_level% (%enchantment_potion_duration%s.) on hit.'
+  Weight: 5
+  MaxLevel: 2
+  MinCost:
+    Base: 2
+    Per_Level: 26
+  MaxCost:
+    Base: 7
+    Per_Level: 26
+  AnvilCost: 3
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SNOW_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Wisdom
+  Description:
+  - Mobs drops x%modifier% more XP.
+  Weight: 5
+  MaxLevel: 5
+  MinCost:
+    Base: 5
+    Per_Level: 11
+  MaxCost:
+    Base: 10
+    Per_Level: 11
+  AnvilCost: 3
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - DESERT_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

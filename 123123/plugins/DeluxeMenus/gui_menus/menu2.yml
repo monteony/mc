@@ -1,0 +1,69 @@
+#  A DeluxeMenus advanced configuration guide
+#=========================================================
+menu_title: '&8MENU (2/4)'
+open_command:
+  - ''
+open_commands:
+size: 45
+# as always, only cool people can open this menu :)
+items:
+  'trade':
+    material: head-%player_name%
+    slot: 20
+    display_name: '&aTrading menu'
+    lore:
+      - '&8You are missing the &bdeluxemenus.shopexample'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+  'trade2':
+    material: zombie_head
+    slot: 24
+    display_name: '&aTrading menu [Dungeon]'
+    lore:
+      - '&8You are missing the &bdeluxemenus.shopexample'
+      - '&8permission which is required to view the item!'
+      - '&fLeft click to close the menu.'
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[message] &8[&6&lDeluxeShop&8] &fYou have closed the menu! &7(1 Second message delay!) <delay=20>'
+  'back':
+    material: hdb-7826
+    slot: 40
+    display_name: '&f&lNEXT PAGE &a(2/4)'
+    lore:
+    left_click_commands:
+      - '[sound] ENTITY_SNOW_GOLEM_DEATH'
+      - '[close]'
+      - '[openguimenu] menu3'
+  'filler_item':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36
+      - 44
+      - 37
+      - 38
+      - 39
+      - 41
+      - 42
+      - 43
+    display_name: ' '

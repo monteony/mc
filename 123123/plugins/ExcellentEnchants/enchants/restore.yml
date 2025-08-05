@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Restore
+  Description:
+  - '%enchantment_trigger_chance%% chance to save item from breaking back to %amount%%'
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 1
+    Per_Level: 21
+  MaxCost:
+    Base: 5
+    Per_Level: 21
+  AnvilCost: 6
+  SupportedItems: breakable
+  PrimaryItems: breakable
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - DESERT_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

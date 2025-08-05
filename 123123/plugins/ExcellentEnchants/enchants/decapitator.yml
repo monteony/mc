@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Decapitator
+  Description:
+  - '%enchantment_trigger_chance%% chance to obtain player''s or mob''s head.'
+  Weight: 2
+  MaxLevel: 2
+  MinCost:
+    Base: 5
+    Per_Level: 30
+  MaxCost:
+    Base: 8
+    Per_Level: 30
+  AnvilCost: 8
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - SNOW_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

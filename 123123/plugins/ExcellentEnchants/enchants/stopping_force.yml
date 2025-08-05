@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Stopping Force
+  Description:
+  - '%enchantment_trigger_chance%% chance to reduce knockback for %amount%%.'
+  Weight: 5
+  MaxLevel: 3
+  MinCost:
+    Base: 3
+    Per_Level: 17
+  MaxCost:
+    Base: 8
+    Per_Level: 17
+  AnvilCost: 8
+  SupportedItems: leggings
+  PrimaryItems: leggings
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

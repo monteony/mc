@@ -1,0 +1,61 @@
+
+# GUI display name
+name: Chọn Class
+
+# Number of slots in your inventory. Must be
+# between 9 and 54 and must be a multiple of 9.
+slots: 27
+
+items:
+
+    class-rogue:
+        slots: [12]
+        function: class-rogue
+        name: '&fThe &8Assassin'
+        hide-flags: true
+        lore:
+            - '{lore}'
+            - ''
+            - '{attribute-lore}'
+
+    class-mage:
+      slots: [12]
+      function: class-mage
+      name: '&a&lThe Mage'
+      hide-flags: true
+      lore:
+        - '{lore}'
+        - ''
+        - '{attribute-lore}'
+
+    class-marksman:
+      slots: [16]
+      function: class-marksman
+      name: '&fThe &aArcher'
+      hide-flags: true
+      lore:
+        - '{lore}'
+        - ''
+        - '{attribute-lore}'
+
+    class-warrior:
+        slots: [10]
+        function: class-warrior
+        name: '&fThe &4Warrior'
+        hide-flags: true
+        lore:
+            - '{lore}'
+            - ''
+            - '{attribute-lore}'
+
+    class-paladin:
+        slots: [14]
+        function: class-paladin
+        name: '&fThe &ePaladin'
+        hide-flags: true
+        lore:
+        - '{lore}'
+        - ''
+        - '{attribute-lore}'
+    asd:
+        slots: [1]

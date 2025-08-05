@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Fire Shield
+  Description:
+  - '%enchantment_trigger_chance%% chance to ignite attackers for %duration%s.'
+  Weight: 2
+  MaxLevel: 4
+  MinCost:
+    Base: 3
+    Per_Level: 16
+  MaxCost:
+    Base: 7
+    Per_Level: 16
+  AnvilCost: 2
+  SupportedItems: chestplate_elytra
+  PrimaryItems: chestplate
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - DESERT_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

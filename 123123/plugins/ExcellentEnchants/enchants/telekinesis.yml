@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Telekinesis
+  Description:
+  - Moves all blocks loot directly to your inventory.
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 5
+    Per_Level: 58
+  MaxCost:
+    Base: 58
+    Per_Level: 58
+  AnvilCost: 1
+  SupportedItems: tool
+  PrimaryItems: mining_tools
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - DESERT_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

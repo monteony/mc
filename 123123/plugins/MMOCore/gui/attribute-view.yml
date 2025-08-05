@@ -1,0 +1,73 @@
+
+# GUI display name
+name: Thuộc tính
+
+
+# Number of slots in your inventory. Must be
+# between 9 and 54 and must be a multiple of 9.
+slots: 27
+
+items:
+    reallocate:
+        slots: [26]
+        function: reallocation
+        item: CAULDRON
+        name: '&aĐiểm thuộc tính'
+        lore:
+            - ''
+            - '&7Bạn đã sử dụng tổng cộng &6{total}&7 điểm'
+            - '&7thuộc tính.'
+            - ''
+            - '&eChuột phải &7để reset lại tất cả các'
+            - '&7thuộc tính đã tăng.'
+            - ''
+            - '&cYêu cầu: &71 điểm reset thuộc tính.'
+            - ''
+            - '&a◆ Điểm reset thuộc tính hiện có: &6{points}'
+    str:
+        slots: [11]
+        function: attribute_strength
+        name: '&a{name}'
+        item: NETHERITE_SWORD
+        lore: # {buffs} returns amount of buffs
+            - ''
+            - '&7Points Spent: &6{spent}&7/&6{max}'
+            - '&7Current {name}: &6&l{current}'
+            - ''
+            - '&8When Leveled Up:'
+            - '&7  +{buff_weapon_damage}% Sát thương vũ khí (&a+{total_weapon_damage}%&7)'
+            - ''
+            - '&eClick to level up for 1 attribute point.'
+            - '&e◆ Current Attribute Points: {attribute_points}'
+    dex:
+        slots: [15]
+        function: attribute_dexterity
+        name: '&a{name}'
+        item: NETHERITE_BOOTS
+        hide-flags: true
+        lore:
+            - ''
+            - '&7Points Spent: &6{spent}&7/&6{max}'
+            - '&7Current {name}: &6&l{current}'
+            - ''
+            - '&8When Leveled Up:'
+            - '&7  +{buff_movement_speed}% Tốc độ di chuyển (&a+{total_movement_speed}%&7)'
+            - '&7  +{buff_attack_speed}% Tốc độ đánh (&a+{total_attack_speed}%&7)'
+            - ''
+            - '&eClick to level up for 1 attribute point.'
+            - '&e◆ Current Attribute Points: {attribute_points}'
+    int:
+        slots: [13]
+        function: attribute_intelligence
+        name: '&a{name}'
+        item: NETHERITE_CHESTPLATE
+        lore:
+            - ''
+            - '&7Points Spent: &6{spent}&7/&6{max}'
+            - '&7Current {name}: &6&l{current}'
+            - ''
+            - '&8When Leveled Up:'
+            - '&7  +{buff_max_health}% Máu tối đa (&a+{total_max_health}%&7)'
+            - ''
+            - '&eClick to level up for 1 attribute point.'
+            - '&e◆ Current Attribute Points: {attribute_points}'

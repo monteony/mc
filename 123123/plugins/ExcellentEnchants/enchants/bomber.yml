@@ -1,0 +1,30 @@
+Definition:
+  DisplayName: Bomber
+  Description:
+  - '%enchantment_trigger_chance%% chance to shoot a TNT ignited for %time%s.'
+  Weight: 1
+  MaxLevel: 3
+  MinCost:
+    Base: 1
+    Per_Level: 17
+  MaxCost:
+    Base: 8
+    Per_Level: 17
+  AnvilCost: 2
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - minecraft:power
+  - excellentenchants:ender_bow
+  - minecraft:flame
+  - excellentenchants:ghast
+  - minecraft:punch
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - DESERT_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

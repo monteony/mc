@@ -1,0 +1,30 @@
+Definition:
+  DisplayName: Ender Bow
+  Description:
+  - Shoots ender pearls instead of arrows.
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 3
+    Per_Level: 50
+  MaxCost:
+    Base: 50
+    Per_Level: 50
+  AnvilCost: 1
+  SupportedItems: bow
+  PrimaryItems: bow
+  Exclusives:
+  - minecraft:power
+  - minecraft:flame
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+  - minecraft:punch
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

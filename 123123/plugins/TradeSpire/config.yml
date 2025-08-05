@@ -1,0 +1,54 @@
+# TradeSpire Configuration 
+
+# GUI Settings
+gui:
+  title: "&8Trade"
+  size: 54  # Must be a multiple of 9 (9, 18, 27, 36, 45, 54)
+  
+  # Slots where players can place their items
+  # Left side slots
+  left-slots: [0, 1, 2, 9, 10, 11, 18, 19, 20, 27, 28, 29, 36, 37, 38]
+  
+  # Right side slots
+  right-slots: [6, 7, 8, 15, 16, 17, 24, 25, 26, 33, 34, 35, 42, 43, 44]
+  
+  # Special slots
+  left-accept-slot: 21   # Left side accept button
+  right-accept-slot: 23  # Right side accept button
+  add-money-slot: 40     # Button to add money to the trade
+  info-slot: 13          # Slot to display trade information
+  
+  # Player preference: if true, players put their items on left side and see others on right
+  # if false, players put their items on right side and see others on left
+  player-gets-left-side: true
+  
+  # Item materials
+  accept-material: EMERALD_BLOCK
+  decline-material: REDSTONE_BLOCK
+  divider-material: BLACK_STAINED_GLASS_PANE
+  add-money-material: GOLD_INGOT
+  
+  # Item names
+  accept-name: "&aAccept Trade"
+  decline-name: "&cDecline Trade"
+  divider-name: " "
+  add-money-name: "&6Add Money"
+  
+  # Lore for itemz
+  add-money-lore:
+    - "&7Click to add money to the trade"
+# Messages
+messages:
+  prefix: "&8[&6TradeSpire&8] "
+  request-sent: "&aYou have sent a trade request to %player%"
+  request-received: "&a%player% wants to trade with you"
+  request-expired: "&cYour trade request to %player% has expired"
+  request-accepted: "&aTrade request accepted. Starting trade with %player%"
+  request-denied: "&cYou denied the trade request from %player%"
+  trade-completed: "&aTrade with %player% completed successfully!"
+  trade-cancelled: "&cTrade cancelled: %reason%"
+
+# Economy Settings
+economy:
+  # Maximum amount of money that can be traded
+  max-amount: 100000000

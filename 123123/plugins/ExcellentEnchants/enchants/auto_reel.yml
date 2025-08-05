@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Auto Reel
+  Description:
+  - Automatically reels in a hook on bite.
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 3
+    Per_Level: 65
+  MaxCost:
+    Base: 65
+    Per_Level: 65
+  AnvilCost: 2
+  SupportedItems: fishing_rod
+  PrimaryItems: fishing_rod
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - JUNGLE_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

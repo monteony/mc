@@ -1,0 +1,26 @@
+Definition:
+  DisplayName: Soulbound
+  Description:
+  - Protects from being dropped on death.
+  Weight: 2
+  MaxLevel: 1
+  MinCost:
+    Base: 4
+    Per_Level: 57
+  MaxCost:
+    Base: 57
+    Per_Level: 57
+  AnvilCost: 4
+  SupportedItems: breakable
+  PrimaryItems: breakable
+  Exclusives:
+  - minecraft:vanishing_curse
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - DESERT_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

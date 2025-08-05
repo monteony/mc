@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Electrified Arrows
+  Description:
+  - '%enchantment_trigger_chance%% chance for an arrow to strike lightning with %damage%❤ extra damage.'
+  Weight: 5
+  MaxLevel: 3
+  MinCost:
+    Base: 3
+    Per_Level: 21
+  MaxCost:
+    Base: 8
+    Per_Level: 21
+  AnvilCost: 2
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - excellentenchants:ender_bow
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

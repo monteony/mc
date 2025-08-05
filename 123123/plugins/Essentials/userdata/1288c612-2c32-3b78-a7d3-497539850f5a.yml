@@ -1,0 +1,57 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1754376702721
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1754398766388
+  login: 1754399306848
+  kits:
+    color: 1754305442824
+    tools: 1754263025114
+    food: 1754263025614
+    pvp: 1754263026115
+    knight: 1754326732082
+    lord: 0
+    paladin: 0
+    duke: 0
+    king: 0
+money: '20096586.990000000000015'
+last-account-name: monteony
+lastlocation:
+  world: 2fe5802c-e308-43fc-b0b9-3a2091c1ab3e
+  world-name: world
+  x: -2.053148263393304
+  y: 100.0
+  z: 0.9215966090508593
+  yaw: 2.2487993240356445
+  pitch: -3.0869619846343994
+logoutlocation:
+  world: 2fe5802c-e308-43fc-b0b9-3a2091c1ab3e
+  world-name: world
+  x: -17.242062861131373
+  y: 102.1875
+  z: 7.342181497114624
+  yaw: -171.4398193359375
+  pitch: 11.8335542678833
+homes:
+  home:
+    world: 2fe5802c-e308-43fc-b0b9-3a2091c1ab3e
+    world-name: world
+    x: -16.806698490085314
+    y: 102.1875
+    z: 11.392918854772216
+    yaw: 40.0780029296875
+    pitch: 17.75027847290039

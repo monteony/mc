@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Vampiric Arrows
+  Description:
+  - '%enchantment_trigger_chance%% chance to restore %amount%❤ on arrow hit.'
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 1
+    Per_Level: 18
+  MaxCost:
+    Base: 5
+    Per_Level: 18
+  AnvilCost: 5
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - excellentenchants:ender_bow
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SWAMP_SPECIAL
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

@@ -1,0 +1,26 @@
+Definition:
+  DisplayName: Flame Walker
+  Description:
+  - Ability to walk on lava, immunity to magma damage.
+  Weight: 1
+  MaxLevel: 2
+  MinCost:
+    Base: 1
+    Per_Level: 28
+  MaxCost:
+    Base: 7
+    Per_Level: 28
+  AnvilCost: 2
+  SupportedItems: boots
+  PrimaryItems: boots
+  Exclusives:
+  - minecraft:frost_walker
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - DESERT_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

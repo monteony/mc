@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Confusion
+  Description:
+  - '%enchantment_trigger_chance%% chance to apply %enchantment_potion_type% %enchantment_potion_level% (%enchantment_potion_duration%s.) on hit.'
+  Weight: 10
+  MaxLevel: 2
+  MinCost:
+    Base: 5
+    Per_Level: 31
+  MaxCost:
+    Base: 9
+    Per_Level: 31
+  AnvilCost: 2
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SNOW_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

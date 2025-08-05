@@ -1,0 +1,57 @@
+# ======================================================
+# Here you can create your own player quests interface.
+#
+# Never delete a %variable% unless you know what you're doing.
+# %achieved% is replaced by the number of completed quests.
+# %drawIn% is replaced by the time remaining before the next quests draw.
+# ======================================================
+player_interface:
+  disable_status: false
+  size: 36
+  inventory_name: '&f七七七七七七七七🎐'
+  progress: '&cTiến độ: &f(%progress%/%required%)'
+  status: ''
+  achieved: '&aHoàn thành'
+  glowing_if_achieved: true
+  complete_get_type: '&eNhấn vào để hoàn thành nhiệm vụ !'
+  player_head:
+    enabled: false
+    slot:
+    - 28
+    - 29
+    - 30
+    item_name: '&bYour quests'
+    item_description:
+    - '&eCompleted quests : &b%achieved%&e/&63'
+    - '&eNext draw in : &c%drawIn%'
+  # ========================================================
+  # Available types : FILL, PLAYER_COMMAND, CONSOLE_COMMAND
+  # Placeholders : %player%
+  # More info on Wiki.
+  # ========================================================
+  quests: # set the position of quests items
+    '1': 11
+    '2': 14
+    '3': 17
+  items:
+    '1':
+      type: PLAYER_COMMAND
+      use_placeholders: true
+      item:
+        material: PAPER
+        custom_model_data: 110007
+        name: '      &bNhiệm vụ làm mới'
+        lore:
+        - ''
+        - '&7Các nhiệm vụ sẽ được làm'
+        - '&7mới mỗi ngày, hãy luôn'
+        - '&7làm nhiệm vụ hằng ngày'
+        - '&7để nhận được những phần'
+        - '&7thưởng hấp dẫn, đừng bỏ'
+        - '&7lỡ nhé!.'
+        - ''
+        - '&6Làm mới nhiệm vụ sau: &f%odailyquests_drawin%'
+        slot:
+        - 29
+        - 30
+        - 31

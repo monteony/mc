@@ -1,0 +1,27 @@
+Definition:
+  DisplayName: Blast Mining
+  Description:
+  - '%enchantment_trigger_chance%% chance to mine blocks by explosion.'
+  Weight: 2
+  MaxLevel: 5
+  MinCost:
+    Base: 3
+    Per_Level: 13
+  MaxCost:
+    Base: 8
+    Per_Level: 13
+  AnvilCost: 2
+  SupportedItems: pickaxe
+  PrimaryItems: pickaxe
+  Exclusives:
+  - excellentenchants:veinminer
+  - excellentenchants:tunnel
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

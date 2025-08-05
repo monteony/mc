@@ -1,0 +1,785 @@
+menu_title: '&f七七七七七七七七⥢'
+open_command: shopspawners1
+size: 54
+update_interval: 1
+
+items:
+
+
+
+
+  'Pig_spawner':
+    material: spawner
+    slot: 19
+    display_name: '&ePig Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$15000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 15000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 240000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 15000'
+      - '[console] spawnermeta give Pig 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 240000'
+      - '[console] spawnermeta give Pig 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Sheep_spawner':
+    material: spawner
+    slot: 20
+    display_name: '&eSheep Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$60000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 60000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 960000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 60000'
+      - '[console] spawnermeta give Sheep 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 960000'
+      - '[console] spawnermeta give Sheep 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Chicken_spawner':
+    material: spawner
+    slot: 21
+    display_name: '&eChicken Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$120000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 120000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 1920000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 120000'
+      - '[console] spawnermeta give Chicken 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 1920000'
+      - '[console] spawnermeta give Chicken 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Cow_spawner':
+    material: spawner
+    slot: 22
+    display_name: '&eCow Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$210000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 210000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 3360000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 210000'
+      - '[console] spawnermeta give Cow 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 3360000'
+      - '[console] spawnermeta give Cow 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Zombie_spawner':
+    material: spawner
+    slot: 23
+    display_name: '&eZombie Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$300000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 300000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 4800000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 300000'
+      - '[console] spawnermeta give Zombie 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 4800000'
+      - '[console] spawnermeta give Zombie 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Skeleton_spawner':
+    material: spawner
+    slot: 24
+    display_name: '&eSkeleton Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$380000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 380000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 6080000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 380000'
+      - '[console] spawnermeta give Skeleton 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 6080000'
+      - '[console] spawnermeta give Skeleton 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Creeper_spawner':
+    material: spawner
+    slot: 25
+    display_name: '&eCreeper Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$440000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 440000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 7040000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 440000'
+      - '[console] spawnermeta give Creeper 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 7040000'
+      - '[console] spawnermeta give Creeper 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Panda_spawner':
+    material: spawner
+    slot: 28
+    display_name: '&ePanda Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$500000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 500000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 8000000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 500000'
+      - '[console] spawnermeta give Panda 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 8000000'
+      - '[console] spawnermeta give Panda 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Blaze_spawner':
+    material: spawner
+    slot: 29
+    display_name: '&eBlaze Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$540000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 540000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 8640000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 540000'
+      - '[console] spawnermeta give Blaze 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 8640000'
+      - '[console] spawnermeta give Blaze 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Hoglin_spawner':
+    material: spawner
+    slot: 30
+    display_name: '&eHoglin Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$600000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 600000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 9600000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 600000'
+      - '[console] spawnermeta give Hoglin 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 9600000'
+      - '[console] spawnermeta give Hoglin 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Piglin_spawner':
+    material: spawner
+    slot: 31
+    display_name: '&ePiglin Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$750000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 750000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 12000000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 750000'
+      - '[console] spawnermeta give Piglin 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 12000000'
+      - '[console] spawnermeta give Piglin 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Enderman_spawner':
+    material: spawner
+    slot: 32
+    display_name: '&eEnderman Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$1050000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 1050000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 16800000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 1050000'
+      - '[console] spawnermeta give Enderman 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 16800000'
+      - '[console] spawnermeta give Enderman 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Turtle_spawner':
+    material: spawner
+    slot: 33
+    display_name: '&eTurtle Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$1350000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 1350000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 21600000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 1350000'
+      - '[console] spawnermeta give Turtle 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 21600000'
+      - '[console] spawnermeta give Turtle 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Iron_Golem_spawner':
+    material: spawner
+    slot: 34
+    display_name: '&eIron Golem Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$1650000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 1650000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 26400000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 1650000'
+      - '[console] spawnermeta give Iron_Golem 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 26400000'
+      - '[console] spawnermeta give Iron_Golem 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+  'Villager_spawner':
+    material: spawner
+    slot: 37
+    display_name: '&eVillager Spawner'
+    lore:
+      - ''
+      - "&8• &fBuy for: &a$2000000/ea"
+      - ''
+      - '&e➦ &aRight-Click to buy 1x'
+      - '   &aShift-Right-Click to buy 16x'
+    hide_effects: true
+    right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 2000000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    shift_right_click_requirement:
+      requirements:
+        has_item:
+          type: has money
+          amount: 32000000
+          strict: true
+          deny_commands:
+          - '[message] &8[&b&l!&8] &b&lShop &8→ &cYou don''t have enough money to buy.'
+    right_click_commands:
+      - '[console] eco take %player_name% 2000000'
+      - '[console] spawnermeta give Villager 1 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+    shift_right_click_commands:
+      - '[console] eco take %player_name% 32000000'
+      - '[console] spawnermeta give Villager 16 %player_name%'
+      - '[message] &8[&b&l!&8] &b&lShop &8→ &aYou have bought this item!'
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[refresh]'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  'shop_previous':
+    material: PAPER
+    model_data: 110007
+    slot: 0
+    display_name: '&f&lᴘʀᴇᴠɪᴏᴜs'
+    click_commands:
+      - '[openguimenu] shop_misc1'
+  'shop_next':
+    material: PAPER
+    model_data: 110007
+    slot: 8
+    display_name: '&f&lɴᴇxᴛ'
+    click_commands:
+      - '[openguimenu] shop_blocks1'
+
+
+
+
+
+
+
+  'shop_redstone':
+    material: PISTON
+    slot: 1
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&e&lRedstone'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_redstone1'
+
+  'shop_decorations':
+    material: FLOWER_POT
+    slot: 2
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&e&lDecorations'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_decorations1'
+
+  'shop_misc':
+    material: TOTEM_OF_UNDYING
+    slot: 3
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&e&lMisc'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_misc1'
+
+  'shop_spawners':
+    material: SPAWNER
+    slot: 4
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    hide_effects: true
+    display_name: '&e&lSpawners'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_spawners1'
+
+  'shop_blocks':
+    material: BRICKS
+    slot: 5
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    hide_effects: true
+    display_name: '&e&lBlocks'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_blocks1'
+
+  'shop_wood':
+    material: OAK_LOG
+    slot: 6
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    hide_effects: true
+    display_name: '&e&lWood'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_wood1'
+
+  'shop_colors':
+    material: CYAN_WOOL
+    slot: 7
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    hide_effects: true
+    display_name: '&e&lColors'
+    lore:
+      - '&7Shop Categories'
+    click_commands:
+      - '[openguimenu] shop_colors1'
+
+
+
+

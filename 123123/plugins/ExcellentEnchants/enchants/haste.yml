@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Haste
+  Description:
+  - Grants permanent %enchantment_potion_type% %enchantment_potion_level% effect.
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 2
+    Per_Level: 19
+  MaxCost:
+    Base: 7
+    Per_Level: 19
+  AnvilCost: 5
+  SupportedItems: tool
+  PrimaryItems: mining_tools
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SAVANNA_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

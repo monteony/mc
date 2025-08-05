@@ -1,0 +1,11 @@
+logger:
+  webhook:
+    # set to false if you don't want the webhook logger to be active
+    enabled: false
+    # set a webhook url where the logs gets send to
+    url: ""
+    username: "UltimateFactionsV2"
+    avatar: "https://www.spigotmc.org/data/resource_icons/81/81103.jpg"
+    faction:
+      logChestOpen: true
+      logChestInteraction: true

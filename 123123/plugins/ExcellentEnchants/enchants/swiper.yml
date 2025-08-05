@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Swiper
+  Description:
+  - '%enchantment_trigger_chance%% chance to steal %amount% XP from players.'
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 2
+    Per_Level: 21
+  MaxCost:
+    Base: 5
+    Per_Level: 21
+  AnvilCost: 7
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SWAMP_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

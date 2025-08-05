@@ -1,0 +1,27 @@
+Definition:
+  DisplayName: Veinminer
+  Description:
+  - Mines up to %amount% blocks of the ore vein at once.
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 2
+    Per_Level: 20
+  MaxCost:
+    Base: 5
+    Per_Level: 20
+  AnvilCost: 5
+  SupportedItems: pickaxe
+  PrimaryItems: pickaxe
+  Exclusives:
+  - excellentenchants:blast_mining
+  - excellentenchants:tunnel
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_SPECIAL
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

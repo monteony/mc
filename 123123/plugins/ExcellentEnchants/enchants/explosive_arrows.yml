@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Explosive Arrows
+  Description:
+  - '%enchantment_trigger_chance%% chance to shoot an explosive arrow.'
+  Weight: 5
+  MaxLevel: 3
+  MinCost:
+    Base: 4
+    Per_Level: 16
+  MaxCost:
+    Base: 9
+    Per_Level: 16
+  AnvilCost: 2
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - excellentenchants:ender_bow
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - TAIGA_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

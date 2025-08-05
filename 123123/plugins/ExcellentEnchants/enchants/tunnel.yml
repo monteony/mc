@@ -1,0 +1,27 @@
+Definition:
+  DisplayName: Tunnel
+  Description:
+  - Mines multiple blocks at once in a certain shape.
+  Weight: 1
+  MaxLevel: 3
+  MinCost:
+    Base: 1
+    Per_Level: 18
+  MaxCost:
+    Base: 6
+    Per_Level: 18
+  AnvilCost: 8
+  SupportedItems: mining_tools
+  PrimaryItems: pickaxe
+  Exclusives:
+  - excellentenchants:veinminer
+  - excellentenchants:blast_mining
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SAVANNA_SPECIAL
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

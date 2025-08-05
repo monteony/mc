@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Thunder
+  Description:
+  - '%enchantment_trigger_chance%% chance to strike lightning with %damage%❤ extra damage.'
+  Weight: 5
+  MaxLevel: 5
+  MinCost:
+    Base: 4
+    Per_Level: 9
+  MaxCost:
+    Base: 9
+    Per_Level: 9
+  AnvilCost: 2
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

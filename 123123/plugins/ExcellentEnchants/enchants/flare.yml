@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Flare
+  Description:
+  - '%enchantment_trigger_chance%% chance to create a torch where arrow lands.'
+  Weight: 5
+  MaxLevel: 1
+  MinCost:
+    Base: 4
+    Per_Level: 48
+  MaxCost:
+    Base: 48
+    Per_Level: 48
+  AnvilCost: 1
+  SupportedItems: bow
+  PrimaryItems: bow
+  Exclusives:
+  - excellentenchants:ender_bow
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - SNOW_COMMON
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

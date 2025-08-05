@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Vampire
+  Description:
+  - '%enchantment_trigger_chance%% chance to heal for %amount%❤ on hit.'
+  Weight: 2
+  MaxLevel: 3
+  MinCost:
+    Base: 4
+    Per_Level: 17
+  MaxCost:
+    Base: 7
+    Per_Level: 17
+  AnvilCost: 7
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SAVANNA_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

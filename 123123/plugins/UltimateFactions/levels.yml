@@ -1,0 +1,37 @@
+0:
+  cost: 0
+  members: 5
+  fly: false
+  fill: false
+  warps: 2
+  # teleport cooldown in ticks (20 ticks = 1 second)
+  warp-cooldown: 100
+  claims: 5
+  potion-effects: []
+  max-active-quests: 1
+  chest-size: 0
+1:
+  cost: 10000
+  fly: false
+  fill: true
+  members: 10
+  warps: 5
+  warp-cooldown: 80
+  claims: 15
+  potion-effects:
+      - jump
+  max-active-quests: 2
+  chest-size: 9
+2:
+  cost: 150000
+  fly: true
+  fill: true
+  members: 15
+  warps: 10
+  warp-cooldown: 60
+  claims: 20
+  potion-effects:
+      - speed
+      - regeneration
+  max-active-quests: 3
+  chest-size: 18

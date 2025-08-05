@@ -1,0 +1,30 @@
+Definition:
+  DisplayName: Ghast
+  Description:
+  - Shoots fireballs instead of arrows.
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 4
+    Per_Level: 59
+  MaxCost:
+    Base: 59
+    Per_Level: 59
+  AnvilCost: 8
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - minecraft:power
+  - excellentenchants:ender_bow
+  - minecraft:flame
+  - excellentenchants:ghast
+  - minecraft:punch
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - DESERT_COMMON
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

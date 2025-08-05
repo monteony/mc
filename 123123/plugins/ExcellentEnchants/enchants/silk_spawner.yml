@@ -1,0 +1,26 @@
+Definition:
+  DisplayName: Silk Spawner
+  Description:
+  - '%enchantment_trigger_chance%% chance to mine spawner.'
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 1
+    Per_Level: 50
+  MaxCost:
+    Base: 50
+    Per_Level: 50
+  AnvilCost: 8
+  SupportedItems: mining_tools
+  PrimaryItems: pickaxe
+  Exclusives:
+  - excellentenchants:smelter
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - JUNGLE_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

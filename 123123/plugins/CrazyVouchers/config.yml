@@ -1,0 +1,29 @@
+# Support: https://discord.gg/badbones-s-live-chat-182615261403283459
+# Github: https://github.com/Crazy-Crew
+# 
+# Issues: https://github.com/Crazy-Crew/CrazyVouchers/issues
+# Features: https://github.com/Crazy-Crew/CrazyVouchers/issues
+# 
+settings:
+  # The prefix that shows up for all commands.
+  prefix: '&6&lVouchers &8→ &r'
+  # This lets you decide between having the old file system like vouchers.yml/vouchercodes.yml or split into vouchers/codes.
+  # 
+  # It defaults to false, but you can always set it to true.
+  # 
+  # This will not migrate back and forth you so make your choice to use this early on!
+  # 
+  use-old-file-system: false
+  # Pick which locale you want to use if your server is in another language.
+  locale: en-US
+  # The prefix that shows up for all console logs.
+  console-prefix: '&7[&cCrazyVouchers&7]: '
+  # Whether you should only be allowed to use vouchers in survival.
+  survival-only: true
+  recipes:
+    # Whether they should be allowed to use vouchers in recipes.
+    toggle: true
+    # Whether an alert should be sent when trying to use vouchers in recipes.
+    alert: false
+  # Whether you want CrazyVouchers to shut up or not, This option is ignored by errors.
+  verbose_logging: true

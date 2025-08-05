@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Poisoned Arrows
+  Description:
+  - '%enchantment_trigger_chance%% chance for arrow to have %enchantment_potion_type% %enchantment_potion_level% (%enchantment_potion_duration%s.)'
+  Weight: 5
+  MaxLevel: 3
+  MinCost:
+    Base: 5
+    Per_Level: 18
+  MaxCost:
+    Base: 9
+    Per_Level: 18
+  AnvilCost: 6
+  SupportedItems: bow_crossbow
+  PrimaryItems: bow_crossbow
+  Exclusives:
+  - excellentenchants:ender_bow
+  - excellentenchants:bomber
+  - excellentenchants:ghast
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - SWAMP_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

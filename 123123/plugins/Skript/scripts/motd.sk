@@ -1,0 +1,10 @@
+on join:
+  wait 2 seconds
+  message ""
+  message "&f &c&lChào mừng bạn đến với ..."
+  message ""
+  message " &8• &7Sử dụng &6/menu &7để xem tiện ích của Server!"
+  message " &8• &7Hãy xem bạn đã làm nhiệm vụ hằng ngày chưa?"
+  message ""
+  message "     &c<link:INSERT_LINK_HERE_WITH_HTTPS>discord.gg &f"
+  message ""

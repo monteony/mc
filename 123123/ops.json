@@ -1,0 +1,32 @@
+[
+  {
+    "uuid": "a3a3b746-d704-3427-8ca1-e7660a8fee87",
+    "name": "vnpd",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "91856e9f-32e8-47b8-8bf5-04dc95cc5225",
+    "name": "monteony",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "6f99075b-b2e0-32cb-90c8-cd42d8504b86",
+    "name": "m",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "adaa4516-3905-30be-90dd-e0da8f1ac0bd",
+    "name": "Ens",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "1288c612-2c32-3b78-a7d3-497539850f5a",
+    "name": "monteony",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

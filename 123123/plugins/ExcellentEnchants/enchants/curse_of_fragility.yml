@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Curse of Fragility
+  Description:
+  - Prevents an item from being grindstoned or anviled.
+  Weight: 10
+  MaxLevel: 1
+  MinCost:
+    Base: 4
+    Per_Level: 62
+  MaxCost:
+    Base: 62
+    Per_Level: 62
+  AnvilCost: 2
+  SupportedItems: breakable
+  PrimaryItems: breakable
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - TAIGA_COMMON
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

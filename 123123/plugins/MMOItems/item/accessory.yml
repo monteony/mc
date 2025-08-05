@@ -1,0 +1,7 @@
+MINECRAFT:NETHER_STAR:
+  base:
+    material: DIAMOND
+    lore:
+    - asd
+    required-level: 10.0
+    attack-damage: 100.0

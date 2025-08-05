@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Water Breathing
+  Description:
+  - Grants permanent %enchantment_potion_type% %enchantment_potion_level% effect.
+  Weight: 1
+  MaxLevel: 1
+  MinCost:
+    Base: 5
+    Per_Level: 62
+  MaxCost:
+    Base: 62
+    Per_Level: 62
+  AnvilCost: 4
+  SupportedItems: helmet
+  PrimaryItems: helmet
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

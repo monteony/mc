@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Seasoned Angler
+  Description:
+  - Increases amount of XP gained from fishing by %amount%%.
+  Weight: 5
+  MaxLevel: 3
+  MinCost:
+    Base: 4
+    Per_Level: 20
+  MaxCost:
+    Base: 7
+    Per_Level: 20
+  AnvilCost: 3
+  SupportedItems: fishing_rod
+  PrimaryItems: fishing_rod
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

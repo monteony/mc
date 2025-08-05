@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Regrowth
+  Description:
+  - Restores %amount%❤ every few seconds.
+  Weight: 2
+  MaxLevel: 4
+  MinCost:
+    Base: 3
+    Per_Level: 11
+  MaxCost:
+    Base: 7
+    Per_Level: 11
+  AnvilCost: 2
+  SupportedItems: chestplate_elytra
+  PrimaryItems: chestplate
+  Exclusives: []
+Distribution:
+  Treasure: true
+  Tradeable: true
+  TradeTypes:
+  - JUNGLE_SPECIAL
+  On_Mob_Spawn_Equipment: false
+  On_Traded_Equipment: false
+  On_Random_Loot: true
+  Discoverable: false

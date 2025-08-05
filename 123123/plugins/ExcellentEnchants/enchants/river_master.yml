@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: River Master
+  Description:
+  - Increases casting distance.
+  Weight: 10
+  MaxLevel: 5
+  MinCost:
+    Base: 4
+    Per_Level: 12
+  MaxCost:
+    Base: 8
+    Per_Level: 12
+  AnvilCost: 8
+  SupportedItems: fishing_rod
+  PrimaryItems: fishing_rod
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - PLAINS_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

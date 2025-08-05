@@ -1,0 +1,28 @@
+Definition:
+  DisplayName: Smelter
+  Description:
+  - Smelts mined blocks with %enchantment_trigger_chance%% chance.
+  Weight: 5
+  MaxLevel: 5
+  MinCost:
+    Base: 5
+    Per_Level: 10
+  MaxCost:
+    Base: 8
+    Per_Level: 10
+  AnvilCost: 7
+  SupportedItems: tool
+  PrimaryItems: mining_tools
+  Exclusives:
+  - minecraft:silk_touch
+  - excellentenchants:silk_chest
+  - excellentenchants:silk_spawner
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - DESERT_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true

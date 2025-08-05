@@ -1,0 +1,25 @@
+Definition:
+  DisplayName: Nimble
+  Description:
+  - Moves all entity's loot directly to your inventory.
+  Weight: 2
+  MaxLevel: 1
+  MinCost:
+    Base: 5
+    Per_Level: 47
+  MaxCost:
+    Base: 47
+    Per_Level: 47
+  AnvilCost: 8
+  SupportedItems: swords_axes
+  PrimaryItems: sword
+  Exclusives: []
+Distribution:
+  Treasure: false
+  Tradeable: true
+  TradeTypes:
+  - JUNGLE_COMMON
+  On_Mob_Spawn_Equipment: true
+  On_Traded_Equipment: true
+  On_Random_Loot: true
+  Discoverable: true
